@@ -1,0 +1,16 @@
+{
+    "application": "PALMCLASS",
+    "version": "1.0",
+    "architecture": "EfficientNetB0",
+    "image_size": 224,
+    "classes": [
+        "BUAH_SAWIT",
+        "DAUN_SAWIT",
+        "BATANG_SAWIT"
+    ],
+    "class_indices": {
+        "BUAH_SAWIT": 0,
+        "DAUN_SAWIT": 1,
+        "BATANG_SAWIT": 2
+    }
+}
